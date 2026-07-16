@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Generated Knowledge Base
+knowledge_base/
+
+# Generated embeddings
+*.npy
+
+# Query/Test Images
+image*.png
+page.png
+main.png
+
+# Dataset (if large)
+input/
+
+# Environment
+.env

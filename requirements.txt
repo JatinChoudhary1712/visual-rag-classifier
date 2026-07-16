@@ -1,0 +1,6 @@
+torch
+torchvision 
+transformers 
+pillow 
+opencv-python 
+faiss-cpu
